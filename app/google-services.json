@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "631483990185",
+    "project_id": "agriverse06",
+    "storage_bucket": "agriverse06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631483990185:android:429591c8449c910a08a9b8",
+        "android_client_info": {
+          "package_name": "com.example.agriverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr3QrxAzmT-olgyVZryBj5INT8RoNY0ug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

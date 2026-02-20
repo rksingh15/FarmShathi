@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.Agriverse" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- Bottom Nav Label Style -->
+    <style name="BottomNavLabelStyle">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>
